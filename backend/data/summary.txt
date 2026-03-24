@@ -1,0 +1,29 @@
+Technology leader and architect with a strong 
+track record shaping strategy, architecture, design, development, and modernization across 
+large-scale application portfolios in financial services, retail, utilities, and digital enterprise 
+environments. Trusted to define target-state architecture, guide portfolio evolution, and align 
+technology direction with business priorities across complex, multi-team organizations.
+
+AI/ML and intelligent systems architecture form a core part of that leadership, including intelligent 
+decisioning, data-driven applications, Generative AI, and Agentic AI that integrate transactional 
+systems, enterprise data, third-party and public data sources, and external enrichment signals into 
+scalable business capabilities. Focused on turning data and models into production-grade decisioning, 
+automation, and intelligent workflow solutions that can operate reliably in enterprise environments.
+
+Cloud-native, event-driven, and data architecture form another core part of that leadership, including 
+cloud-native applications, microservices ecosystems, event-driven systems, APIs, and distributed 
+platforms that improve agility, resilience, scalability, and long-term maintainability. This has 
+included greenfield solution design, modernization of legacy estates, event-driven integration, 
+scalable data flows, and architecture patterns built for complex enterprise environments.
+
+Leadership extends beyond solution design into engineering execution and organizational effectiveness. 
+Experience includes application portfolio leadership, engineering management, architecture governance, 
+delivery direction, and enablement of modern engineering practices across architecture, software 
+engineering, DevSecOps, quality engineering, and SRE. Regularly operate with executive stakeholders 
+on roadmap planning, modernization strategy, cross-team delivery, people development, and 
+technical leadership across complex environments.
+
+Core focus areas: Application Portfolio Leadership, AI/ML Architecture, Generative AI, Agentic AI, AWS, 
+Cloud and Data Architecture, Enterprise Modernization, Greenfield Development, Microservices, 
+Event-Driven Architecture, Distributed Systems, Architecture Governance, Engineering Leadership, 
+DevSecOps, Organizational Enablement.
